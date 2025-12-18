@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        n = Number(prompt("enter the n:"))
+
+        sum = 0
+        p = n;
+        while (n > 0) {
+            rem = n % 10;
+            sum = sum + rem * rem * rem;
+            n = Math.floor(n / 10);
+        }
+        if (p == sum) {
+            console.log("this is a armstrong no");
+        }
+        else {
+            console.log(" this is a not armstrong no");
+        }
+        
+    </script>
+</body>
+
+</html>
+
+
+<!-- typescript:- 
+
+ var n:number=Number(prompt("enter the n:"))
+
+        var sum = 0
+        var p = n;
+        var rem=0
+        while (n > 0) {
+            rem = n % 10;
+            sum = sum + rem * rem * rem;
+            n = Math.floor(n / 10);
+        }
+        if (p == sum) {
+            console.log("this is a armstrong no");
+        }
+        else {
+            console.log(" this is a not armstrong no");
+        } -->

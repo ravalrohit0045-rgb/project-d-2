@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        n=Number(prompt("enter the number"))
+        flag=0
+        if (n == 0 || n == 1) {
+            console.log("consonant");
+        }
+        for (i = 2; i <= n / 2; i++) {
+            if (n % i == 0) {
+                flag = 1;
+                break;
+            }
+        }
+        if (flag == 0) {
+            console.log("this is prime");
+        }
+        else {
+            console.log("this is not prime");
+        }
+    </script>
+</body>
+
+</html>
+
+
+<!-- typescript:- 
+
+var n:number=Number(prompt("enter the number"))
+        var flag=0
+        var i
+        if (n == 0 || n == 1) {
+            console.log("consonant");
+        }
+        for (i = 2; i <= n / 2; i++) {
+            if (n % i == 0) {
+                flag = 1;
+                break;
+            }
+        }
+        if (flag == 0) {
+            console.log("this is prime");
+        }
+        else {
+            console.log("this is not prime");
+        } -->

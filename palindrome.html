@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        n = Number(prompt("enter the digit:"))
+        var last
+       var  first
+        if (n < 0) {
+            n = -n;
+        }
+        last = n % 10;
+
+        while (n >= 10) {
+            n = Math.floor(n / 10)
+        }
+        first = n;
+
+        console.log("first digit" + first);
+        console.log("last digit" + last);
+
+        if (first == last) {
+            console.log("digit is palindrome")
+        }
+        else {
+            console.log("digit is not palindrome")
+        }
+    </script>
+</body>
+
+</html>
+
+
+<!-- typescript:- 
+
+var n:number = Number(prompt("enter the digit:"))
+        var last
+       var  first
+        if (n < 0) {
+            n = -n;
+        }
+        last = n % 10;
+
+        while (n >= 10) {
+            n = Math.floor(n / 10)
+        }
+        first = n;
+
+        console.log("first digit:" + first);
+        console.log("last digit:" + last);
+
+        if (first == last) {
+            console.log("digit is palindrome")
+        }
+        else {
+            console.log("digit is not palindrome")
+        } -->
